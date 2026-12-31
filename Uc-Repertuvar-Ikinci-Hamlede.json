@@ -1,0 +1,2263 @@
+{
+  "format": "chess-library-book/1",
+  "id": "uc-repertuvar-ikinci-hamle-v1",
+  "title": "Üç Repertuvar · İkinci Hamlede",
+  "author": "İngiliz, Sicilya ve Şah Hint için ek çalışmalar",
+  "orientation": "author",
+  "chapters": [
+    {
+      "title": "1 · Sicilya · İkinci hamlede piyonlar ve kenar atları",
+      "flipped": true,
+      "intro": [
+        "Rakip gelişimi geciktirdiyse merkeze girme zamanını seç. İlk önce f3 ile h3’ü karşılaştır. İki sürüşten yalnız biri atın doğal karesini kapatıyor.",
+        "Ana hatta 1.e4 1...c5 2.f3 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.e4 1...c5 2.h3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "h2h3"
+            },
+            {
+              "move": "d7d6",
+              "question": "2.h3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "Rakip g4’ü tuttu. Bizim alışılmış ...d6 planımıza engel yok. Nc3’ü görünce önce d4’ü iki taşla kontrol et. Beyaz daha sonra g3 sürerse Kapalı Sicilya’ya dön."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "b8c6"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.e5",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "e4e5"
+            },
+            {
+              "move": "b8c6",
+              "question": "2.e5 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce b8 karesindeki taşın görevine bak.",
+              "text": "e5’in ileri bir karakol olabilmesi için d4’ten ya da f4’ten destek alması gerekir. ...Nc6 ile ilk saldırıyı yap. Nf3 gelince ...f6 ile zincirin ucuna yüklen."
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "f7f6"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.a4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "a2a4"
+            },
+            {
+              "move": "b8c6",
+              "question": "2.a4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce b8 karesindeki taşın görevine bak.",
+              "text": "a4’le ...b5’i güçleştirdi. Vezir kanadına bir hamle daha harcamadan d4’e bak. Bb5 gelince c6 atının arkasındaki d7 piyonu hâlâ yerinde."
+            },
+            {
+              "move": "f1b5"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "c6d4"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "a7a6"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.c4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "b8c6",
+              "question": "2.c4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce b8 karesindeki taşın görevine bak.",
+              "text": "İki beyaz piyon d5’i tutuyor. Siyahla d4’e kaç taş yerleştirebileceğini hesapla. ...e5’ten sonra d5’in rakibe kalması ödediğin bedel."
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "e7e5"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "d7d6"
+            },
+            {
+              "move": "a2a3"
+            },
+            {
+              "move": "g8e7"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.g4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "g2g4"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.g4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "g piyonu yürüyünce en hızlı yanıt merkezde. ...d5 ile c8 filinin g4’e baktığı çaprazı aç. h3’e ...h5 gelince g4’ü bir kez daha say."
+            },
+            {
+              "move": "h2h3"
+            },
+            {
+              "move": "h7h5"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.h4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "h2h4"
+            },
+            {
+              "move": "b8c6",
+              "question": "2.h4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce b8 karesindeki taşın görevine bak.",
+              "text": "h4’e karşı hemen ...g6 sürmek rakibe saldıracak bir piyon verir. Önce ...Nc6 ile d4’e, ardından ...Nf6 ile e4’e birer saldırı getir."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "g8f6"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.Na3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "b1a3"
+            },
+            {
+              "move": "b8c6",
+              "question": "2.Na3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce b8 karesindeki taşın görevine bak.",
+              "text": "a3 atı c4’e bakıyor. ...Nc6 ile d4’e baskı kur. Bb5’e ...d5 sürdüğünde c6 atının artık şaha bağlı olduğunu da hesaba kat."
+            },
+            {
+              "move": "f1b5"
+            },
+            {
+              "move": "d7d5"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "d5e4"
+            },
+            {
+              "move": "f3e5"
+            },
+            {
+              "move": "d8d5"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.Nh3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "g1h3"
+            },
+            {
+              "move": "b8c6",
+              "question": "2.Nh3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce b8 karesindeki taşın görevine bak.",
+              "text": "h3 atı f4’e gidebilir. O kareden d5’e baktığı için önce c6 atını çıkar. f4’e sıçrarsa e4’e karşı tempo kazan."
+            },
+            {
+              "move": "h3f4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "d2d3"
+            },
+            {
+              "move": "e7e6"
+            },
+            {
+              "move": "g2g3"
+            },
+            {
+              "move": "d7d5"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "e2e4"
+        },
+        {
+          "move": "c7c5"
+        },
+        {
+          "move": "f2f3"
+        },
+        {
+          "move": "d7d5",
+          "question": "2.f3 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce d7 karesindeki taşın görevine bak.",
+          "text": "f3 e4’ü tutuyor ama g1 atının karesini aldı. Merkeze hemen vur. exd5’ten sonra vezir d5’e çıktığında rakibin f3’ten tempo kazanacak atı yok. Yine de Nc3’ü hesapla."
+        },
+        {
+          "move": "e4d5"
+        },
+        {
+          "move": "d8d5"
+        }
+      ]
+    },
+    {
+      "title": "2 · Sicilya · Fil, vezir ve şah dışarıda",
+      "flipped": true,
+      "intro": [
+        "İkinci hamlede çıkan bir taşı her zaman kovalamak gerekmez. Önce taşın neye saldırdığına bak. Sonra a6, b5 ve d3’teki fillere ayrı ayrı cevap ver.",
+        "Ana hatta 1.e4 1...c5 2.Be2 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.e4 1...c5 2.Bd3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "f1d3"
+            },
+            {
+              "move": "b8c6",
+              "question": "2.Bd3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce b8 karesindeki taşın görevine bak.",
+              "text": "Fil e4’ü koruyor, bedeli d2 piyonunun yolunu kapatmak. d4 henüz gelmeyeceğinden ...g6 ve ...Bg7 için zamanın var."
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g7g6"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.Bb5",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "f1b5"
+            },
+            {
+              "move": "a7a6",
+              "question": "2.Bb5 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce a7 karesindeki taşın görevine bak.",
+              "text": "b5 fili şah çekmiyor. ...a6 ile geri çekilmeye zorla. Fil e2’ye dönerse bir tempo ile ...Nc6 oynayabilirsin."
+            },
+            {
+              "move": "b5e2"
+            },
+            {
+              "move": "b8c6"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "e7e5"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.Ba6",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "f1a6"
+            },
+            {
+              "move": "b8a6",
+              "question": "2.Ba6 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce b8 karesindeki taşın görevine bak.",
+              "text": "a6’daki fil korumasız. İki alışın da yasal olduğunu gör. Atla alırsan b piyonu yerinde kalır. Atın dönüş yolları b4 ve c7."
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g7g6"
+            },
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "d7d6"
+            },
+            {
+              "move": "e1g1"
+            },
+            {
+              "move": "f8g7"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.Qe2",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "d1e2"
+            },
+            {
+              "move": "b8c6",
+              "question": "2.Qe2 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce b8 karesindeki taşın görevine bak.",
+              "text": "Vezir e4’ü savunuyor fakat f1 filinin çıkışını daraltıyor. ...Nc6 ile d4’ü tut. g7 filinin karşısında hangi piyonun kalacağını izle."
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g7g6"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.Qg4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "d1g4"
+            },
+            {
+              "move": "g8f6",
+              "question": "2.Qg4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g8 karesindeki taşın görevine bak.",
+              "text": "Vezir g7’yi hedefliyor. ...Nf6 ile vezire saldırırken g4’ü atın gerçekten vurduğunu doğrula. Vezir kaçınca c6 atını çıkar."
+            },
+            {
+              "move": "g4e2"
+            },
+            {
+              "move": "b8c6"
+            }
+          ]
+        },
+        {
+          "title": "1.e4 1...c5 2.Ke2",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "e1e2"
+            },
+            {
+              "move": "g8f6",
+              "question": "2.Ke2 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g8 karesindeki taşın görevine bak.",
+              "text": "Beyaz artık rok yapamaz. Şahı hemen kovalama. ...Nf6 ile e4’e saldır ve ...e6 ile d5’i hazırla. Merkez açıldığında e2 şahı için güvenli bir yer bulmak zorlaşacak."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "e7e6"
+            },
+            {
+              "move": "e2e1"
+            },
+            {
+              "move": "b8c6"
+            },
+            {
+              "move": "f2f4"
+            },
+            {
+              "move": "f8e7"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "e2e4"
+        },
+        {
+          "move": "c7c5"
+        },
+        {
+          "move": "f1e2"
+        },
+        {
+          "move": "b8c6",
+          "question": "2.Be2 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce b8 karesindeki taşın görevine bak.",
+          "text": "e2 fili g4’ü tutuyor ama e4 piyonunu korumuyor. İki atı geliştirirken hangisinin d4’e, hangisinin e4’e baktığını söyle."
+        },
+        {
+          "move": "g1f3"
+        },
+        {
+          "move": "g8f6"
+        },
+        {
+          "move": "b1c3"
+        },
+        {
+          "move": "e7e5"
+        },
+        {
+          "move": "e1g1"
+        },
+        {
+          "move": "f8e7"
+        }
+      ]
+    },
+    {
+      "title": "3 · 1.d4 Nf6 · Merkezdeki iki gambit",
+      "flipped": true,
+      "intro": [
+        "f6 atının d5, e4 ve g4 karelerine ulaşabildiğini gör. Bir piyonu alabiliyorsan sonraki hamlede atı neyin savunacağını da belirle.",
+        "Ana hatta 1.d4 1...Nf6 2.b3 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.d4 1...Nf6 2.f3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "f2f3"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.f3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "f3 ile e4 hazırlanıyor. ...d5 sayesinde e4’te hem piyon hem atla almayı düşünebilirsin. 1.f3 d5 2.d4 Nf6 sırasıyla İngiliz 88’e dön."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "e7e6"
+            },
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "e4d5"
+            },
+            {
+              "move": "f6d5"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.h3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "h2h3"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.h3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "Beyaz g4’ü tuttu. ...d5 ile e4’ü kısıtla. Nf3’ten sonra ...c5 ile merkezdeki ilk hedefi d4 olarak seç."
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "c7c5"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.d5",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "d4d5"
+            },
+            {
+              "move": "e7e6",
+              "question": "2.d5 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "d5 piyonu alan kazandı ama henüz onu destekleyen c4 piyonu yok. ...e6 ile hemen sor. dxe6’ya f piyonuyla alırsan f hattın açılır, e6’da hedef bırakmanın bedelini unutma."
+            },
+            {
+              "move": "d5e6"
+            },
+            {
+              "move": "f7e6"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "b8c6"
+            },
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "f8b4"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.b4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "b2b4"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.b4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "b4’ün c5 üzerindeki etkisini kabul et ve merkezi ...d5 ile al. e3’e ...Bf5 oynarken e6’yı sürmeden önce beyaz kareli filini zincirin dışına çıkar."
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "c8f5"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.e4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "f6e4",
+              "question": "2.e4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce f6 karesindeki taşın görevine bak.",
+              "text": "e4 piyonu korunmuyor. ...Nxe4’ten sonra Bd3 e4 atına saldırır. ...d5 ile destekle. Önce ...d6 seçersen Şah Hint 49–50’deki başka bir hamle sırasına girersin."
+            },
+            {
+              "move": "f1d3"
+            },
+            {
+              "move": "d7d5"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "b8c6"
+            },
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "c8g4"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.f4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "f2f4"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.f4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "f4 ve d4 birlikte e5’i tutuyor. ...d5 ise e4’ü kontrol eder. e3’ten sonra karşılıklı güçlü kareleri belirle ve c8 filini f5’e çıkar."
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "c8f5"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.g4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "g2g4"
+            },
+            {
+              "move": "f6g4",
+              "question": "2.g4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce f6 karesindeki taşın görevine bak.",
+              "text": "g4 piyonunu al. e4 sonrası atı geri sürmeden önce ...d6 oyna. c8 filinin d7, e6 ve f5 üzerinden g4’ü korumaya başladığını gör."
+            },
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "d7d6"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "d2d4"
+        },
+        {
+          "move": "g8f6"
+        },
+        {
+          "move": "b2b3"
+        },
+        {
+          "move": "g7g6",
+          "question": "2.b3 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce g7 karesindeki taşın görevine bak.",
+          "text": "b2 ve g7 filleri aynı çapraza bakacak. f6 atımız arada kaldığı sürece fillerin birbirini alamayacağını göster. ...O-O’dan önce e4’e nasıl yanıt vereceğini seç."
+        },
+        {
+          "move": "c1b2"
+        },
+        {
+          "move": "f8g7"
+        },
+        {
+          "move": "e2e3"
+        },
+        {
+          "move": "e8g8"
+        },
+        {
+          "move": "f1e2"
+        },
+        {
+          "move": "f6e4"
+        }
+      ]
+    },
+    {
+      "title": "4 · 1.d4 Nf6 · Vezir kanadı erken açılırsa",
+      "flipped": true,
+      "intro": [
+        "Beyaz d piyonunu oynayınca çıkan filin yerini değiştir. Fil e3’teyse gelişimini sürdür. h6’ya giderse g piyonunun önünde ne olduğunu kontrol et.",
+        "Ana hatta 1.d4 1...Nf6 2.Na3 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.d4 1...Nf6 2.Bd2",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "c1d2"
+            },
+            {
+              "move": "g7g6",
+              "question": "2.Bd2 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g7 karesindeki taşın görevine bak.",
+              "text": "Fil d2’de vezirin önünü kapattı. Kendi planını bozmak zorunda değilsin. c4 gelince g7 filin d4’e hangi taş çekildikten sonra bakacak?"
+            },
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "f8g7"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "d7d5"
+            },
+            {
+              "move": "c4d5"
+            },
+            {
+              "move": "f6d5"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.Be3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "c1e3"
+            },
+            {
+              "move": "g7g6",
+              "question": "2.Be3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g7 karesindeki taşın görevine bak.",
+              "text": "e3 fili d4’ü savunuyor ama e piyonunun yolunda duruyor. ...g6 ve ...Bg7’yi bitir. f6 atın oynarsa filin d4’e yeni bir baskı kurar."
+            },
+            {
+              "move": "g2g3"
+            },
+            {
+              "move": "f8g7"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.Bh6",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "c1h6"
+            },
+            {
+              "move": "g7h6",
+              "question": "2.Bh6 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g7 karesindeki taşın görevine bak.",
+              "text": "h6’daki filin geri alınamayacağını doğrula. ...gxh6 ile taş kazanıyorsun. Açılan g7 karesini filin için kullan, h piyonlarını şimdilik düzeltmeye uğraşma."
+            },
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "f8g7"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "e8g8"
+            },
+            {
+              "move": "d1d2"
+            },
+            {
+              "move": "d7d5"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.Qd2",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "d1d2"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.Qd2 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "Vezir d2’de c1 filini sıkıştırıyor. ...d5 ile merkeze yerleş. ...Bf5’ten sonra c2’yi savunan taşları say."
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "c8f5"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.Qd3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "d1d3"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.Qd3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "Vezir d3’ten e4’ü tutuyor. ...d5 aynı kareyi f6 atıyla ikinci kez denetler. e3’e ...c5 geldiğinde d4’te değişimden sonra vezirin yerini yeniden değerlendir."
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "c7c5"
+            }
+          ]
+        },
+        {
+          "title": "1.d4 1...Nf6 2.Kd2",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "e1d2"
+            },
+            {
+              "move": "c7c5",
+              "question": "2.Kd2 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce c7 karesindeki taşın görevine bak.",
+              "text": "Şah d hattında. ...c5 ile d4’e hemen temas et. Rakip e3’le savunursa ...d5 sür. c ve d hatları açıldığında gelişim farkını kullan."
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "d7d5"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "d2d4"
+        },
+        {
+          "move": "g8f6"
+        },
+        {
+          "move": "b1a3"
+        },
+        {
+          "move": "d7d5",
+          "question": "2.Na3 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce d7 karesindeki taşın görevine bak.",
+          "text": "a3 atı b5 ve c4’ü tutuyor. ...d5’le e4’ü kontrol et. c3’e ...c6 ile karşılık verdiğinde b5’i hangi piyonun tuttuğunu söyle."
+        },
+        {
+          "move": "c2c3"
+        },
+        {
+          "move": "c7c6"
+        },
+        {
+          "move": "g1f3"
+        },
+        {
+          "move": "c8f5"
+        },
+        {
+          "move": "c1f4"
+        },
+        {
+          "move": "e7e6"
+        }
+      ]
+    },
+    {
+      "title": "5 · 1.c4 Nf6 · İlk kanat sürüşüne karşı",
+      "flipped": true,
+      "intro": [
+        "Şah Hint düzenine girmek elindeki seçeneklerden biri. Beyazın d4’e etkisi gecikmişse ...e5 ve ...d5 ikilisini de aramaya başla.",
+        "Ana hatta 1.c4 1...Nf6 2.a3 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.c4 1...Nf6 2.f3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "f2f3"
+            },
+            {
+              "move": "e7e5",
+              "question": "2.f3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "f3 yüzünden g1 atı gelişmekte zorlanır. ...e5 sür, ...d5’i hazırla. cxd5 gelirse f6 atıyla geri alışını hesapla."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "d7d5"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...Nf6 2.h3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "h2h3"
+            },
+            {
+              "move": "e7e5",
+              "question": "2.h3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "h3 g4’ü tutuyor ama d5’e etkisi yok. ...e5 ile c4’e karşı merkez kur. ...d5 sonrasında e5 piyonunun savunmasını tekrar kontrol et."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "d7d5"
+            },
+            {
+              "move": "c4d5"
+            },
+            {
+              "move": "f6d5"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "b8c6"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...Nf6 2.c5",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "c4c5"
+            },
+            {
+              "move": "e7e5",
+              "question": "2.c5 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "İleri çıkan c5 piyonu d6’yı denetliyor. ...e5 ile d4’ü al. Qc2 c5’i tutunca ...Na6 ile ikinci saldırganı getir."
+            },
+            {
+              "move": "d1c2"
+            },
+            {
+              "move": "b8a6"
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "a6c5"
+            },
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "e5d4"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...Nf6 2.a4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "a2a4"
+            },
+            {
+              "move": "e7e5",
+              "question": "2.a4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "a4’e ...e5. Rakip b5’i kısıtlasa da d5’e hazırladığın ikinci merkez piyonunu durdurmadı. cxd5 sonrası atını merkeze getir."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "d7d5"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...Nf6 2.f4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "f2f4"
+            },
+            {
+              "move": "g7g6",
+              "question": "2.f4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g7 karesindeki taşın görevine bak.",
+              "text": "c4 ve f4 önemli iki merkez karesine bakar ama d4’ü tutmaz. ...g6’dan sonra ...c5 ile d4’ü zorlaştır. Beyazın e piyonuna dikkat et."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "f8g7"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "d7d6"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...Nf6 2.g4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "g2g4"
+            },
+            {
+              "move": "f6g4",
+              "question": "2.g4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce f6 karesindeki taşın görevine bak.",
+              "text": "f6 atı g4’ü alır. Nc3 ile d5’e bakan bir taş çıkınca d7’yi boşalt. c8 filinin g4’teki ata ulaştığını doğrula."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "d7d6"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...Nf6 2.h4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "h2h4"
+            },
+            {
+              "move": "e7e5",
+              "question": "2.h4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "h4’ün etkisi g5’te. ...e5 ile merkezi al. Nc3’e ...Bb4 geldiğinde d2 piyonu yüzünden henüz mutlak açmaz olmadığını fark et."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "f8b4"
+            },
+            {
+              "move": "d2d3"
+            },
+            {
+              "move": "e8g8"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "f6g4"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...Nf6 2.Nh3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "g1h3"
+            },
+            {
+              "move": "e7e5",
+              "question": "2.Nh3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "h3 atının d4’e etkisi yok. ...e5 ve ...d5’i hazırla. f4’e sıçrayınca d5’i kaç kez tuttuğunu yeniden say."
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "d7d5"
+            },
+            {
+              "move": "c4d5"
+            },
+            {
+              "move": "f6d5"
+            },
+            {
+              "move": "g2g3"
+            },
+            {
+              "move": "b8c6"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "c2c4"
+        },
+        {
+          "move": "g8f6"
+        },
+        {
+          "move": "a2a3"
+        },
+        {
+          "move": "c7c5",
+          "question": "2.a3 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce c7 karesindeki taşın görevine bak.",
+          "text": "a3, b4 sürüşü için dayanak. ...c5 ile b4’ü denetle. ...Nc6’dan sonra d4’e hangi taşların hücum ettiğini say."
+        },
+        {
+          "move": "b1c3"
+        },
+        {
+          "move": "b8c6"
+        }
+      ]
+    },
+    {
+      "title": "6 · 1.c4 Nf6 · Vezir c2, b3 veya a4’te",
+      "flipped": true,
+      "intro": [
+        "Üç vezir hamlesinin başlangıç çaprazı aynı. Her varış karesinde vezirin ilk tehdidini söyle. Ardından d7 piyonunu kaldırırsan şahın güvende kalıp kalmayacağını hesapla.",
+        "Ana hatta 1.c4 1...Nf6 2.Qc2 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.c4 1...Nf6 2.Qb3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "d1b3"
+            },
+            {
+              "move": "c7c5",
+              "question": "2.Qb3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce c7 karesindeki taşın görevine bak.",
+              "text": "Vezir b3’ten b7’ye bakıyor. c8 fili b7’yi henüz koruyor. ...c5 ile d4’e baskı yap, ...e6 ile d5’i hazırla."
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "e7e6"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...Nf6 2.Qa4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "d1a4"
+            },
+            {
+              "move": "c7c5",
+              "question": "2.Qa4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce c7 karesindeki taşın görevine bak.",
+              "text": "Qa4 şah çekmiyor. d7 piyonu çaprazı kapatıyor. ...c5 ile d4’ü tut ve d piyonunu oynamadan önce bu çaprazı bir kez daha kontrol et."
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "e7e6"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "b8c6"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "d7d5"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "c2c4"
+        },
+        {
+          "move": "g8f6"
+        },
+        {
+          "move": "d1c2"
+        },
+        {
+          "move": "e7e5",
+          "question": "2.Qc2 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce e7 karesindeki taşın görevine bak.",
+          "text": "Qc2 ile e4 hazırlanıyor. ...e5 d4’ü tutar. ...c6 ile d5 sürüşü için bir dayanak daha kur."
+        },
+        {
+          "move": "e2e3"
+        },
+        {
+          "move": "c7c6"
+        },
+        {
+          "move": "g1f3"
+        },
+        {
+          "move": "e5e4"
+        },
+        {
+          "move": "f3d4"
+        },
+        {
+          "move": "f8c5"
+        }
+      ]
+    },
+    {
+      "title": "7 · 1.Nf3 Nf6 · d4 henüz gelmedi",
+      "flipped": true,
+      "intro": [
+        "c3 ve a3’ten sonra d4 gelebilir. Beyaz g piyonunu iki adım sürerse önce malzeme hesabı yap. Olası bir e4 cevabını da hesaba kat.",
+        "Ana hatta 1.Nf3 1...Nf6 2.a3 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.Nf3 1...Nf6 2.c3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "c2c3"
+            },
+            {
+              "move": "g7g6",
+              "question": "2.c3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g7 karesindeki taşın görevine bak.",
+              "text": "c3 d4’e dayanak, fakat b1 atına kapalı bir kare. ...g6 ve ...Bg7’den sonra atın d2’ye gelişinin c1 filine etkisini gözle."
+            },
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "f8g7"
+            }
+          ]
+        },
+        {
+          "title": "1.Nf3 1...Nf6 2.h3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "h2h3"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.h3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "h3’e ...d5 ile merkezden yanıt ver. d4 gelince e6 oynamadan önce filini f5’e çıkar. g4 sürülürse filin kaçışını hesapla."
+            },
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "c8f5"
+            },
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "e7e6"
+            },
+            {
+              "move": "c4d5"
+            },
+            {
+              "move": "e6d5"
+            }
+          ]
+        },
+        {
+          "title": "1.Nf3 1...Nf6 2.a4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "a2a4"
+            },
+            {
+              "move": "c7c5",
+              "question": "2.a4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce c7 karesindeki taşın görevine bak.",
+              "text": "a4’ün denetlediği b5’i kullanmaya ihtiyacın yok. ...c5 ile d4’e baskı getir. Beyaz e3 sürerse ...Nc6 aynı hedefe ikinci kez bakar."
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "b8c6"
+            }
+          ]
+        },
+        {
+          "title": "1.Nf3 1...Nf6 2.g4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "g2g4"
+            },
+            {
+              "move": "f6g4",
+              "question": "2.g4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce f6 karesindeki taşın görevine bak.",
+              "text": "g4 korunmuyor. Atla al. e4 sonrası ...e5, d4 ve f4’ü kontrol eder. Rakip h3 sürerse atın f6’ya dönebilir."
+            },
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "e7e5"
+            },
+            {
+              "move": "h2h3"
+            },
+            {
+              "move": "g4f6"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "b8c6"
+            }
+          ]
+        },
+        {
+          "title": "1.Nf3 1...Nf6 2.h4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "h2h4"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.h4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "h4’ü aynalama. ...d5 ile e4’ü tutup g3’e ...c5 ile karşılık ver. g2 fili geldiğinde d5 piyonunu kimin koruduğunu kontrol et."
+            },
+            {
+              "move": "g2g3"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "f1g2"
+            },
+            {
+              "move": "g7g6"
+            },
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "c5d4"
+            }
+          ]
+        },
+        {
+          "title": "1.Nf3 1...Nf6 2.Na3",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "b1a3"
+            },
+            {
+              "move": "c7c5",
+              "question": "2.Na3 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce c7 karesindeki taşın görevine bak.",
+              "text": "a3 atı b5 ve c4’ü tutar. ...c5 ve ...d5 ile merkeze yerleş. c4’te bir at çıkarsa d5’in ona saldıracağını gör."
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "d7d5"
+            },
+            {
+              "move": "f1e2"
+            },
+            {
+              "move": "c8f5"
+            },
+            {
+              "move": "e1g1"
+            },
+            {
+              "move": "b8c6"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "g1f3"
+        },
+        {
+          "move": "g8f6"
+        },
+        {
+          "move": "a2a3"
+        },
+        {
+          "move": "g7g6",
+          "question": "2.a3 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce g7 karesindeki taşın görevine bak.",
+          "text": "Beyaz b4’e hazırlanıyor. ...g6 ile uzun çaprazı aç. d4 gelince ...Bg7 oyna. Beyazın a3’e ayırdığı tempoyu kendi rok hazırlığında kullan."
+        },
+        {
+          "move": "d2d4"
+        },
+        {
+          "move": "f8g7"
+        },
+        {
+          "move": "c2c4"
+        },
+        {
+          "move": "e8g8"
+        },
+        {
+          "move": "e2e3"
+        },
+        {
+          "move": "c7c5"
+        }
+      ]
+    },
+    {
+      "title": "8 · 1.Nf3 Nf6 · Aynı at yeniden oynarsa",
+      "flipped": true,
+      "intro": [
+        "Rakip atını ikinci kez oynadığında merkezi kazanmak için tek hamlen var. e5’e kendi piyonunla mı yerleşirsin, oradaki atı d6 ile mi uzaklaştırırsın?",
+        "Ana hatta 1.Nf3 1...Nf6 2.Ng1 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.Nf3 1...Nf6 2.Nd4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "f3d4"
+            },
+            {
+              "move": "e7e5",
+              "question": "2.Nd4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "d4’teki ata ...e5 ile saldır. At b3’e gidince d5’i sür. Beyaz atın merkezden kenara gitmesi sana ikinci piyonu sürmek için zaman verdi."
+            },
+            {
+              "move": "d4b3"
+            },
+            {
+              "move": "d7d5"
+            },
+            {
+              "move": "g2g3"
+            },
+            {
+              "move": "a7a5"
+            },
+            {
+              "move": "a2a4"
+            },
+            {
+              "move": "b8c6"
+            }
+          ]
+        },
+        {
+          "title": "1.Nf3 1...Nf6 2.Nh4",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "f3h4"
+            },
+            {
+              "move": "e7e5",
+              "question": "2.Nh4 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "h4 atı f5’i tutuyor. ...e5 ve ...d5 ile merkezi kurarken c4’ün d5’i tehdit ettiğini unutma. cxd5’e ...Nxd5’i hesapla."
+            },
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "d7d5"
+            },
+            {
+              "move": "c4d5"
+            },
+            {
+              "move": "f6d5"
+            },
+            {
+              "move": "h4f3"
+            },
+            {
+              "move": "b8c6"
+            }
+          ]
+        },
+        {
+          "title": "1.Nf3 1...Nf6 2.Ne5",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "f3e5"
+            },
+            {
+              "move": "d7d6",
+              "question": "2.Ne5 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "e5 atını ...d6 ile geri gönder. Nf3 gelince e5’e kendi piyonunu yerleştir. d6 piyonu artık onu koruyor."
+            },
+            {
+              "move": "e5f3"
+            },
+            {
+              "move": "e7e5"
+            },
+            {
+              "move": "d2d3"
+            },
+            {
+              "move": "b8c6"
+            },
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "d6d5"
+            }
+          ]
+        },
+        {
+          "title": "1.Nf3 1...Nf6 2.Ng5",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "f3g5"
+            },
+            {
+              "move": "e7e5",
+              "question": "2.Ng5 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce e7 karesindeki taşın görevine bak.",
+              "text": "g5 atı f7’ye bakıyor ama yanında ikinci bir saldırgan yok. ...e5 sonrası e4 gelirse ...d5 ile merkeze vur. f7’yi bir kez daha say."
+            },
+            {
+              "move": "e2e4"
+            },
+            {
+              "move": "d7d5"
+            }
+          ]
+        },
+        {
+          "title": "1.Nf3 1...Nf6 2.Rg1",
+          "flipped": true,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "h1g1"
+            },
+            {
+              "move": "d7d5",
+              "question": "2.Rg1 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce d7 karesindeki taşın görevine bak.",
+              "text": "Kale g1’e gelince Beyaz kısa rok hakkını kaybetti. ...d5 ve ...c5 ile merkezi açmaya çalış. Şahın hangi kanatta kalacağını gelişim belirleyecek."
+            },
+            {
+              "move": "d2d4"
+            },
+            {
+              "move": "c7c5"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "g1f3"
+        },
+        {
+          "move": "g8f6"
+        },
+        {
+          "move": "f3g1"
+        },
+        {
+          "move": "e7e5",
+          "question": "2.Ng1 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce e7 karesindeki taşın görevine bak.",
+          "text": "Rakip iki temposunu geri verdi. Kendi atını geri çekmek yerine ...e5 ve ...d5 ile merkezi kur. d5 piyonunun e4’ü tuttuğuna dikkat et."
+        },
+        {
+          "move": "e2e3"
+        },
+        {
+          "move": "d7d5"
+        }
+      ]
+    },
+    {
+      "title": "9 · Beyazla · Erken ...g6 ve ...d6",
+      "flipped": false,
+      "intro": [
+        "En tanıdık taş dizilişi her zaman en tanıdık hamle sırasından gelmez. Önce ...c6 ile ...c5 arasındaki farkı bul. Sonra d5’e baskı kuracak taşını seç.",
+        "Ana hatta 1.c4 1...g6 2.g3 2...c6 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.c4 1...c5 2.Nc3 2...g6",
+          "flipped": false,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "g7g6"
+            },
+            {
+              "move": "g2g3",
+              "question": "2...g6 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g2 karesindeki taşın görevine bak.",
+              "text": "Simetrik İngiliz’e ...g6 erken geldi. Biz de g3 oynuyoruz. ...Bg7 sonrası e3 ile d4’ü hazırla. e3 piyonu aynı zamanda f4’e destek verir."
+            },
+            {
+              "move": "f8g7"
+            },
+            {
+              "move": "e2e3"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...d6 2.Nc3 2...c6",
+          "flipped": false,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "d7d6"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "c7c6"
+            },
+            {
+              "move": "g2g3",
+              "question": "2...c6 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g2 karesindeki taşın görevine bak.",
+              "text": "d6 ve c6 birlikte d5 ve e5 için iki seçenek bırakıyor. g3’le bekle. ...Nf6 ve ...e5 görünce g2 filini geciktirmeden rok hazırlığını bitir."
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "e7e5"
+            },
+            {
+              "move": "f1g2"
+            },
+            {
+              "move": "f8e7"
+            },
+            {
+              "move": "e1g1"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...d6 2.Nc3 2...c5",
+          "flipped": false,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "d7d6"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "g2g3",
+              "question": "2...c5 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g2 karesindeki taşın görevine bak.",
+              "text": "d6’lı simetride d4’e baskı var. g3 ve Bg2 ile d5’e bir baskı daha getir. Beyazın c3 atı ve c4 piyonu da bu kareyi tutuyor."
+            },
+            {
+              "move": "b8c6"
+            },
+            {
+              "move": "f1g2"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "c2c4"
+        },
+        {
+          "move": "g7g6"
+        },
+        {
+          "move": "g2g3"
+        },
+        {
+          "move": "c7c6"
+        },
+        {
+          "move": "f1g2",
+          "question": "2...c6 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce f1 karesindeki taşın görevine bak.",
+          "text": "...c6 ile ...d5 hazırlığına g2 filini geliştirerek cevap ver. d5 geldiğinde d4 oynarsan c4’te değişim sonrası vezirin a4’e çıkıp çıkamadığını denetle."
+        },
+        {
+          "move": "d7d5"
+        },
+        {
+          "move": "d2d4"
+        }
+      ]
+    },
+    {
+      "title": "10 · Beyazla · Dört yoldan uzun çapraza",
+      "flipped": false,
+      "intro": [
+        "Siyahın ikinci hamlesini görür görmez d4 oynama. g2 filinin gelişimini tamamla veya hazırla. c6’daki taşın at ya da piyon olması d5’teki değişimi nasıl etkiler?",
+        "Ana hatta 1.c4 1...e6 2.g3 2...Nc6 konumundan sonraki cevabı bul. Ardından aşağıdaki diğer başlangıçları dene. Her dal ilk hamleden başlar.",
+        {
+          "title": "1.c4 1...b6 2.g3 2...c5",
+          "flipped": false,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "b7b6"
+            },
+            {
+              "move": "g2g3"
+            },
+            {
+              "move": "c7c5"
+            },
+            {
+              "move": "f1g2",
+              "question": "2...c5 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce f1 karesindeki taşın görevine bak.",
+              "text": "b6 ve c5’ten sonra iki uzun çaprazı birlikte düşün. Bg2 ve Nc3 ile d5’i baskıla. ...Bb7 gelince e3 oyna. d4’e hazırlanırken g2 filinin yolu açık kalıyor."
+            },
+            {
+              "move": "b8c6"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "c8b7"
+            },
+            {
+              "move": "e2e3"
+            },
+            {
+              "move": "e7e6"
+            },
+            {
+              "move": "d2d4"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...c6 2.Nf3 2...Nf6",
+          "flipped": false,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "c7c6"
+            },
+            {
+              "move": "g1f3"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "g2g3",
+              "question": "2...Nf6 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce g2 karesindeki taşın görevine bak.",
+              "text": "c6’dan sonra ...Nf6 geldi. g3 ile ...d5’i bekle. Siyahın piyonu d5’e yerleşirse d4 sürmekle Bg2’yi önce oynamak arasındaki farkı incele."
+            },
+            {
+              "move": "d7d5"
+            },
+            {
+              "move": "d2d4"
+            }
+          ]
+        },
+        {
+          "title": "1.c4 1...f5 2.g3 2...d6",
+          "flipped": false,
+          "intro": "Önce kendi adayını ve rakibin en güçlü cevabını yaz. Sonraki hamleler bir analiz örneğidir.",
+          "steps": [
+            {
+              "move": "c2c4"
+            },
+            {
+              "move": "f7f5"
+            },
+            {
+              "move": "g2g3"
+            },
+            {
+              "move": "d7d6"
+            },
+            {
+              "move": "f1g2",
+              "question": "2...d6 sonrasında bu çalışmada hangi cevabı seçersin?",
+              "hint": "Önce f1 karesindeki taşın görevine bak.",
+              "text": "...f5 ve ...d6, ...e5’i haber veriyor. Bg2 ile d5’e bak. ...e5 ve ...Be7 karşısında b4 denemesi c5’i denetler. Önce merkezin ne kadar süre kapalı kalacağını hesapla."
+            },
+            {
+              "move": "e7e5"
+            },
+            {
+              "move": "b1c3"
+            },
+            {
+              "move": "f8e7"
+            },
+            {
+              "move": "b2b4"
+            },
+            {
+              "move": "g8f6"
+            },
+            {
+              "move": "d2d3"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "move": "c2c4"
+        },
+        {
+          "move": "e7e6"
+        },
+        {
+          "move": "g2g3"
+        },
+        {
+          "move": "b8c6"
+        },
+        {
+          "move": "f1g2",
+          "question": "2...Nc6 sonrasında bu çalışmada hangi cevabı seçersin?",
+          "hint": "Önce f1 karesindeki taşın görevine bak.",
+          "text": "...Nc6, d5’i piyonla destekleyecek c7 piyonunun önünde. Bg2 ve d4’le Katalan benzeri bir konum kur. ...dxc4’te hemen piyonu kovalamadan önce rokunu hazırla."
+        },
+        {
+          "move": "d7d5"
+        },
+        {
+          "move": "d2d4"
+        },
+        {
+          "move": "d5c4"
+        },
+        {
+          "move": "g1f3"
+        },
+        {
+          "move": "a8b8"
+        },
+        {
+          "move": "e1g1"
+        }
+      ]
+    }
+  ]
+}
